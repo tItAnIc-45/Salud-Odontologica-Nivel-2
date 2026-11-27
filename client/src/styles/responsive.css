@@ -1,0 +1,93 @@
+/* ==========================================================================
+   11. MEDIA QUERIES (RESPONSIVE)
+   ========================================================================== */
+@media(max-width: 900px) {
+  .hero-grid, .intro-grid, .feature-grid, .team-grid, .appointment-grid { gap: 45px; }
+  .nav-links { gap: 17px; }
+  .hero-visual { height: 400px; }
+  .section { padding: 85px 0; }
+  .contact-grid { gap: 30px; }
+  
+  .hero { padding-top: 65px; }
+  .hero-visual { height: 410px; }
+  .hero h1 { font-size: 52px; }
+}
+
+@media(max-width: 700px) {
+  .container, .header .container, .hero .container { width: min(100% - 34px, 540px); }
+  .topbar-inner { justify-content: center; gap: 14px; font-size: 9px; }
+  .topbar-inner span:nth-child(2) { display: none; }
+  .nav-wrap { height: 70px; }
+  .menu-toggle { display: block; }
+  
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 22px 25px 26px;
+    box-shadow: 0 15px 25px #0d33441a;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 19px;
+  }
+  .nav-links.open { display: flex; }
+  .nav-cta { justify-content: space-between; }
+  
+  .hero { padding: 55px 0 22px; }
+  .hero-grid, .intro-grid, .feature-grid, .team-grid, .appointment-grid, .contact-grid { grid-template-columns: 1fr; }
+  .hero-grid { gap: 38px; }
+  .hero h1 { font-size: 48px; line-height: 1.1; letter-spacing: -1.5px; }
+  .hero-copy > p { font-size: 14px; }
+  .hero-actions { gap: 20px; }
+  .hero-visual { height: 340px; margin-left: 25px; }
+  .hero-note { left: -22px; bottom: 20px; padding: 14px 16px; }
+  .hero-bottom { margin-top: 48px; gap: 10px; font-size: 7px; }
+  
+  .section { padding: 70px 0; }
+  .intro-grid, .team-grid { gap: 48px; }
+  .intro-image { height: 330px; }
+  .intro h2, .section h2 { font-size: 40px; }
+  .section-heading { display: block; }
+  .section-heading > p { margin-top: 17px; }
+  
+  .service-grid { grid-template-columns: 1fr 1fr; }
+  .service-card { padding: 20px; min-height: 220px; }
+  .service-card h3 { font-size: 20px; }
+  
+  .feature-band { padding: 65px 0; }
+  .feature-grid { gap: 35px; }
+  .feature-photo { height: 280px; }
+  .team-photo { height: 330px; margin-left: 20px; }
+  
+  .appointment-grid { gap: 35px; }
+  .appointment-form { padding: 27px 23px; }
+  
+  .map-frame { height: 310px; }
+  .footer-main { padding: 28px 0; gap: 18px; flex-wrap: wrap; }
+  .footer-main > p { font-size: 17px; order: 3; width: 100%; margin: 0; }
+  .footer-bottom { gap: 12px; line-height: 1.6; }
+  .values { gap: 8px; }
+  
+  .promo-modal {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+  .promo-content { padding: 28px; }
+  .promo-logo { width: 175px; height: 60px; }
+  .promo-visual { grid-row: 1; min-height: 220px; height: 220px; }
+  .promo-bird { width: 105px; }
+}
+
+@media(max-width: 420px) {
+  .service-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 43px; }
+  .hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .topbar-inner { gap: 10px; }
+  .topbar-inner a { font-size: 9px; }
+  .hero-visual { height: 300px; }
+}

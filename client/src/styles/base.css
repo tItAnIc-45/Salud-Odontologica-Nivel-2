@@ -1,0 +1,44 @@
+/* ==========================================================================
+   1. CONFIGURACIÓN BASE Y VARIABLES
+   ========================================================================== */
+:root {
+  font-family: "DM Sans Variable", "DM Sans", sans-serif;
+  color: #173746;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --navy: #103b4b;
+  --deep: #0b2f3d;
+  --teal: #1e6074;
+  --lime: #eff45b;
+  --ink: #173746;
+  --muted: #71828a;
+  --cream: #f6f7f3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.container {
+  width: min(1160px, calc(100% - 48px));
+  margin: auto;
+}
+

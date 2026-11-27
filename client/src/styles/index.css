@@ -1,0 +1,16 @@
+/* Orden de carga de los estilos. Cada archivo cubre una parte de la página. */
+@import "./base.css";
+@import "./header.css";
+@import "./hero.css";
+@import "./sections.css";
+@import "./services.css";
+@import "./feature.css";
+@import "./booking.css";
+@import "./contact.css";
+@import "./footer.css";
+@import "./promo.css";
+@import "./responsive.css";
+@import "./portal.css";
+@import "./admin.css";
+@import "./extras.css";
+@import "./demo.css";

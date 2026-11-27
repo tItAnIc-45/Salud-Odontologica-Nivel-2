@@ -1,0 +1,164 @@
+/* ==========================================================================
+   10. MODAL DE PROMOCIÓN ANIMADA
+   ========================================================================== */
+.promo-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(5, 25, 35, .76);
+  backdrop-filter: blur(7px);
+  animation: promoFade .4s ease;
+}
+
+.promo-modal {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(900px, 96vw);
+  height: 460px;
+  min-height: 460px;
+  max-height: 460px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, .3);
+}
+
+.promo-visual {
+  position: relative;
+  height: 460px;
+  min-height: 0;
+  overflow: hidden;
+  background: #d9eeee;
+}
+
+.promo-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 42px 38px;
+}
+
+.promo-logo {
+  width: 220px;
+  height: 75px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.promo-label {
+  margin-top: 28px;
+  padding: 8px 15px;
+  border-radius: 30px;
+  background: #eff45b;
+  color: #173746;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.promo-content h2 {
+  margin: 18px 0 12px;
+  color: #103b4b;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.12;
+}
+
+.promo-content h2 em {
+  color: #c69b20;
+}
+
+.promo-modal .promo-content p {
+  color: #526873 !important;
+  opacity: 1 !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+.promo-modal .promo-content small {
+  margin-top: 20px;
+  color: #526873 !important;
+  opacity: 1 !important;
+  font-weight: 500;
+}
+
+.promo-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 15px 23px;
+  border-radius: 5px;
+  background: #eff45b;
+  color: #173746;
+  font-weight: 800;
+  text-decoration: none;
+  transition: .25s;
+}
+
+.promo-button:hover {
+  background: #dce64b;
+  transform: translateY(-3px);
+}
+
+.promo-patient {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 57% center;
+  filter: brightness(.78) contrast(1.08) saturate(.9) !important;
+}
+
+.promo-bird {
+  position: absolute;
+  z-index: 2;
+  width: 125px;
+  height: auto;
+  left: 0;
+  top: 25%;
+  filter: drop-shadow(0 5px 10px rgba(0,0,0,.25));
+  animation: birdJourney 5s ease-in-out 1s both;
+}
+
+.promo-close {
+  position: absolute;
+  z-index: 5;
+  top: 13px;
+  right: 13px;
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  border: 0;
+  border-radius: 50%;
+  background: white;
+  color: #174d60;
+  cursor: pointer;
+  box-shadow: 0 3px 12px #0002;
+}
+
+.promo-close:hover {
+  background: #eff45b;
+}
+
+@keyframes promoFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes birdJourney {
+  0% { transform: translate(0, 0) rotate(-8deg) scale(.65); opacity: 0; }
+  12% { opacity: 1; }
+  42% { transform: translate(190px, 95px) rotate(5deg) scale(1); }
+  55% { transform: translate(205px, 100px) rotate(-5deg) scale(1.08); }
+  65% { transform: translate(205px, 100px) rotate(0) scale(1.08); }
+  82% { transform: translate(100px, 20px) rotate(-10deg) scale(.9); }
+  90%, 93%, 96%, 100% { transform: translate(0, 0) rotate(0) scale(.65); opacity: 0; }
+}
+

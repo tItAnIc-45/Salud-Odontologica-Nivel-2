@@ -1,0 +1,144 @@
+/* ==========================================================================
+   2. TOPBAR Y HEADER
+   ========================================================================== */
+.topbar {
+  background: #0b3040;
+  color: #e9f1f2;
+  font-size: 11px;
+  letter-spacing: .04em;
+}
+
+.topbar-inner {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 28px;
+}
+
+.topbar span, .topbar a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.header {
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 5px 24px #082b3a0a;
+}
+
+.header .container {
+  width: min(1280px, calc(100% - 64px));
+}
+
+.nav-wrap {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  color: #dfe944;
+  font-size: 37px;
+  line-height: 1;
+  transform: rotate(-20deg);
+}
+
+.brand strong {
+  display: block;
+  font-size: 23px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -1.3px;
+}
+
+.brand strong span {
+  color: #d4df32;
+}
+
+.brand small {
+  display: block;
+  font-size: 7px;
+  letter-spacing: 3px;
+  margin-top: 5px;
+  color: #3d6d7a;
+}
+
+.brand-logo {
+  width: 210px;
+  height: 70px;
+  object-fit: contain;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  font-weight: 600;
+  color: #17465b;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.under-link:hover {
+  color: #a5b500;
+}
+
+.nav-cta, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 16px 21px;
+  transition: .2s;
+}
+
+.nav-cta, .btn-lime {
+  background: var(--lime);
+  color: #173746;
+}
+
+.nav-cta:hover, .btn-lime:hover {
+  background: #e0e94a;
+  transform: translateY(-2px);
+}
+
+.nav-cta {
+  border-radius: 5px;
+  padding: 17px 24px;
+  letter-spacing: 0.3px;
+  box-shadow: 0 5px 15px rgba(15, 55, 70, 0.08);
+}
+
+.nav-cta:hover {
+  box-shadow: 0 8px 20px rgba(15, 55, 70, 0.15);
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--navy);
+}
+
