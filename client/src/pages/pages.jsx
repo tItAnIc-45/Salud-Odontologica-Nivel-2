@@ -24,14 +24,14 @@ export function Home() {
     <>
       <PromoModal />
       <Hero />
-      <About />
       <Services limit={3} />
       <div className="container more-link"><Link className="under-link" to="/tratamientos">Ver todos los tratamientos <ArrowUpRight size={17} /></Link></div>
-      <Feature />
       <section className="section home-blog"><div className="container">
         <div className="section-heading"><div><div className="eyebrow dark"><span></span> BLOG</div><h2>Consejos para tu sonrisa.</h2></div><Link className="under-link" to="/blog">Ver todos los artículos <ArrowUpRight size={17} /></Link></div>
         <BlogList limit={3} filters={false} />
       </div></section>
+      <About />
+      <Feature />
       <CtaBand />
     </>
   );

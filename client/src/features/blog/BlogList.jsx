@@ -32,6 +32,13 @@ export default function BlogList({ limit, filters = true }) {
           <label className="blog-search"><Search size={16} /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Buscar un artículo" aria-label="Buscar un artículo" /></label>
         </div>
       )}
+      {filters && posts.length > 0 && (
+        <p className="blog-results" role="status">
+          {shown.length === posts.length
+            ? `${posts.length} ${posts.length === 1 ? "artículo" : "artículos"}`
+            : `${shown.length} de ${posts.length} artículos${cat ? ` en ${cat}` : ""}${q.trim() ? ` para “${q.trim()}”` : ""}`}
+        </p>
+      )}
       {shown.length === 0
         ? <p className="muted">{posts.length === 0 ? "Pronto publicaremos nuestros primeros artículos." : "No encontramos artículos con ese filtro."}</p>
         : <div className="post-grid">{shown.map((p) => <BlogCard key={p.id} post={p} />)}</div>}

@@ -1,4 +1,6 @@
 import React from "react";
+import { Link } from "react-router-dom";
+import { ArrowUpRight } from "lucide-react";
 import { useLanding } from "@/features/landing/useLanding.js";
 
 export default function Faq() {
@@ -9,6 +11,10 @@ export default function Faq() {
     <section className="faq section">
       <div className="container faq-list">
         {items.map((n) => <details key={n}><summary>{f[`q${n}`]}</summary><p>{f[`a${n}`]}</p></details>)}
+        <div className="faq-close">
+          <p>¿No encuentras tu duda?</p>
+          <Link className="under-link" to="/contacto">Escríbenos y te respondemos <ArrowUpRight size={16} /></Link>
+        </div>
       </div>
     </section>
   );
